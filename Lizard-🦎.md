@@ -26,6 +26,11 @@ import { Lizard, program } from "./mod.ts";
 export { Lizard };
 ```
 
+To run your commands just enter:
+```
+lizard [command] {options}
+```
+
 ### App Details (name, description, version)
 
 There are two ways to define the app details. The first way is to define all details together and the second is to define them separately.
