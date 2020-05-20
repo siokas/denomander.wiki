@@ -1,5 +1,3 @@
-# Lizard 🦎
-
 There is a new, much simpler and much cleaner, way to define you cli commands and options. It is called __Lizard__ 🦎 and it is inspired by Laravel's Artisan commands. So you just install the lizard tool and create a lizard.ts file in your project's root folder with all your commands and options! Actually it is a wrapper around _Denomander_ api. 
 
 ## Instalation
