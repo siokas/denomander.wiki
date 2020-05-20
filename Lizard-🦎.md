@@ -5,7 +5,7 @@ There is a new, much simpler and much cleaner, way to define you cli commands an
 To install __Lizard__ 🦎just call the deno install command in your terminal:
 
 ```
-deno install --allow-run --allow-read --allow-net -n lizard lizard_installer.ts
+deno install --allow-run --allow-read --allow-net -n lizard https://deno.land/x/denomander/lizard_installer.ts
 ```
 
 Now you have to create a file called ```lizard.ts``` and place it in your project's root folder.
